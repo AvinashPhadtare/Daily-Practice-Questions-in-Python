@@ -1,3 +1,68 @@
+# ========================= Question =========================
+# You are given a dictionary containing member registration data.
+#
+# Your task is to build a MemberValidator class that validates
+# all the registration details according to the given rules.
+#
+# The registration data contains:
+#
+# {
+#     "name": "Avinash Sharma",
+#     "email": "avinash@gnait.com",
+#     "phone": "9876543210",
+#     "age": 22,
+#     "plan": "premium",
+#     "emergency_contact": "9876543211"
+# }
+#
+# Validation Rules:
+#
+# 1. Name:
+#    - Must contain at least 2 words.
+#    - Must contain only letters and spaces.
+#    - Must be between 3 and 50 characters long.
+#
+# 2. Email:
+#    - Must contain an '@' symbol.
+#    - Must contain a dot (.) after the '@' symbol.
+#
+# 3. Phone:
+#    - Must contain exactly 10 digits.
+#    - Must start with 6, 7, 8, or 9 (Indian mobile number).
+#
+# 4. Age:
+#    - Must be between 16 and 80 (inclusive).
+#
+# 5. Plan:
+#    - Must be one of the following:
+#      "basic", "premium", "vip".
+#
+# 6. Emergency Contact:
+#    - Must contain exactly 10 digits.
+#    - Must start with 6, 7, 8, or 9.
+#    - Must be different from the member's phone number.
+#
+# Requirements:
+#
+# - Create a class named MemberValidator.
+# - Pass the registration dictionary through the constructor.
+# - Create separate validation methods for each field.
+# - Collect ALL validation errors in a list.
+# - Do not stop validation after finding the first error.
+# - If a field is valid, do not add an error for that field.
+#
+# Return:
+#
+# Return a ValidationResults object containing:
+#
+# ValidationResults(
+#     is_valid = bool,
+#     errors = list_of_error_messages
+# )
+#
+# ============================================================
+
+
 # ========================= Solution =========================
 class ValidationResults:
     def __init__(self, is_valid, errors):
