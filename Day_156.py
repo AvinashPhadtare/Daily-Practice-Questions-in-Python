@@ -63,8 +63,7 @@
 # are considered the same, and only AC is printed.
 # ============================================================
 
-
-# ======================= Solution =======================
+# ======================= Solution ===========================
 from itertools import combinations_with_replacement
 
 def generate_combinations_with_replacement(string, r):
@@ -77,7 +76,7 @@ def generate_combinations_with_replacement(string, r):
         print(''.join(item))
 
 
-# ======================== Usage =========================
+# ========================== Usage ============================
 string, r = input().split()
 
 r = int(r)
