@@ -33,7 +33,6 @@
 # =========================================================
 
 # ======================= Solution =======================
-from hmac import new
 from itertools import product
 
 def cartesian_product(A, B):
