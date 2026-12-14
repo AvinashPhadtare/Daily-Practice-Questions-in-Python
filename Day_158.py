@@ -42,8 +42,7 @@ def cartesian_product(A, B):
     
     # Sort the result
     result.sort()
-    
-    # Print the tuples separated by spaces
+
     print(' '.join(str(t) for t in result))
 
 
