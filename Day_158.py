@@ -37,10 +37,8 @@ from hmac import new
 from itertools import product
 
 def cartesian_product(A, B):
-    # Compute the Cartesian product using itertools.product
     result = list(product(A, B))
     
-    # Sort the result
     result.sort()
 
     print(' '.join(str(t) for t in result))
