@@ -68,9 +68,6 @@ def generate_permutations(string, r):
 string, r = input().split()
 
 r = int(r)
-
-# Sort the string before generating permutations
 string = sorted(string)
 
-# Call the function
 generate_permutations(string, r)
