@@ -59,7 +59,6 @@ def generate_permutations(string, r):
     # Generate all permutations of size r
     result = permutations(string, r)
 
-    # Print each permutation as a string
     for item in result:
         print(''.join(item))
 
