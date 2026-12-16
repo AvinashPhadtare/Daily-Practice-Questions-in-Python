@@ -1,5 +1,4 @@
 # ========================= Question =========================
-
 # Build a CLI Tool for a Gym API using argparse.
 #
 # You need to create a command-line interface (CLI) tool that
@@ -119,10 +118,7 @@ import argparse
 import json
 import os
 
-
-# =========================== JSON STORAGE =================================
 FILE_NAME = "gym_data.json"
-
 
 def load_data():
     """Load data from JSON file."""
@@ -158,8 +154,6 @@ def save_data(data):
 
     with open(FILE_NAME, "w") as file:
         json.dump(data, file, indent=4)
-
-
 
 # ========================= MEMBERS ===================================
 class Members:
@@ -219,8 +213,6 @@ class Members:
 
         return f"Member {member_id} not found."
 
-
-
 # ========================== PAYMENTS ==================================
 class Payments:
 
@@ -249,8 +241,6 @@ class Payments:
             "Total Payments": total,
             "Payments": report
         }
-
-
 
 # ========================== STATS ==================================
 class Stats:
@@ -298,7 +288,6 @@ class Stats:
         }
 
 
-
 # ========================== ARGPARSE==================================
 parser = argparse.ArgumentParser(
     description="Gym Management CLI"
@@ -308,7 +297,6 @@ parser = argparse.ArgumentParser(
 subparsers = parser.add_subparsers(
     dest="command"
 )
-
 
 
 # =========================== MEMBERS COMMAND =================================
@@ -368,7 +356,6 @@ delete_parser.add_argument(
     required=True,
     help="Member ID"
 )
-
 
 
 # ========================== PAYMENTS COMMAND ==================================
@@ -493,7 +480,6 @@ elif args.command == "payments":
     else:
         payments_parser.print_help()
 
-
 elif args.command == "stats":
 
     if args.stats_command == "summary":
@@ -508,7 +494,6 @@ elif args.command == "stats":
 
     else:
         stats_parser.print_help()
-
-
+        
 else:
     parser.print_help()
