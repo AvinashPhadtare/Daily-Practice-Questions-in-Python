@@ -95,6 +95,7 @@ class TTLCache:
         self.cache_misses = 0
         self.cache_expired_keys_cleaned = 0 
 
+    
     def set(self, key, value, ttl: float):
         expiry_time = time.monotonic() + ttl
         self.cache[key] = (value, expiry_time)
@@ -115,6 +116,7 @@ class TTLCache:
             self.cache_misses += 1
             return None
 
+    
     def delete(self, key):
         self.cache.pop(key, None)
     
@@ -127,6 +129,7 @@ class TTLCache:
                 del self.cache[key]
                 self.cache_expired_keys_cleaned += 1
 
+    
     def stats(self):
         self.cleanup()
 
@@ -143,8 +146,8 @@ class TTLCache:
             "hit_rate": hit_rate
         }
 
-# ========================= Example =========================
 
+# ========================= Example =========================
 cache = TTLCache()
 
 # 1. Store three items with different expiry times
