@@ -53,19 +53,18 @@ def min_max_scale(nums: list):
     return result
 
 # ======================== Test Cases ========================
-if __name__ == "__main__":
-    nums = [10, 20, 30]
-    print(min_max_scale(nums))  # Expected Output: [0.0, 0.5, 1.0]
+    
+nums = [10, 20, 30]
+print(min_max_scale(nums))  # Expected Output: [0.0, 0.5, 1.0]
 
-    nums = [2, 4, 8]
-    print(min_max_scale(nums))  # Expected Output: [0.0, 0.33, 1.0]
+nums = [2, 4, 8]
+print(min_max_scale(nums))  # Expected Output: [0.0, 0.33, 1.0]
 
-    nums = [5, 5, 5]
-    print(min_max_scale(nums))  # Expected Output: [0.0, 0.0, 0.0]
+nums = [5, 5, 5]
+print(min_max_scale(nums))  # Expected Output: [0.0, 0.0, 0.0]
 
-    nums = [-10, 0, 10]
-    print(min_max_scale(nums))  # Expected Output: [0.0, 0.5, 1.0]
+nums = [-10, 0, 10]
+print(min_max_scale(nums))  # Expected Output: [0.0, 0.5, 1.0]
 
-    # Test Case 5
-    nums = [1000000, -1000000]
-    print(min_max_scale(nums))  # Expected Output: [1.0, 0.0]
+nums = [1000000, -1000000]
+print(min_max_scale(nums))  # Expected Output: [1.0, 0.0]
